@@ -30,12 +30,6 @@ Private key in JSON text format for the service account WP-Stateless will use to
 ## WP_STATELESS_MEDIA_KEY_FILE_PATH
 File path to private key file in JSON format.  
 
-## WP_STATELESS_MEDIA_OVERRIDE_CACHE_CONTROL
-Enable or disable the ability to control the default cache control assigned by GCS.  
-  
-accepted values: `true`, `false`  
-default value: `false`  
-
 ## WP_STATELESS_MEDIA_CACHE_CONTROL
 Control the default cache control assigned by GCS.  
   
