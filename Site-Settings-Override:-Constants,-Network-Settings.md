@@ -17,3 +17,13 @@ default value: `cdn`
 **WP_STATELESS_MEDIA_BODY_REWTITE**  
 accepted values: `true`, `false`  
 default value: `true`
+
+**WP_STATELESS_MEDIA_ON_FLY**  
+accepted values: `true`, `false`  
+default value: `false`
+
+**WP_STATELESS_MEDIA_BUCKET** 
+
+**WP_STATELESS_MEDIA_ROOT_DIR**  
+
+**WP_STATELESS_MEDIA_JSON_KEY**  
