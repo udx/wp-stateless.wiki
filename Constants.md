@@ -1,4 +1,4 @@
-Constants are set via the [https://codex.wordpress.org/Editing_wp-config.php](wp-config.php file) and will override any settings configured at the network or site level.
+Constants are set via the [wp-config.php file](https://codex.wordpress.org/Editing_wp-config.php) and will override any settings configured at the network or site level.
 
 # Available Constants
 
