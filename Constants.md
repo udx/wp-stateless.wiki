@@ -1,4 +1,4 @@
-Constants are set via the wp-config.php file.
+Constants are set via the wp-config.php file and will override any settings configured at the network or site level.
 
 # Available Constants
 
