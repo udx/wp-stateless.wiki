@@ -30,3 +30,11 @@ From within your project, visit *Storage > [Browser](https://console.cloud.googl
 5. Open the JSON file and copy the contents into the *Service Account JSON* textarea within the WP-Stateless settings panel.
 
 ## 5. Configure WP-Stateless Settings
+
+From the WP-Stateless settings panel, the basic settings you should concern yourself with to get started are: *Mode*, *Bucket*, and *Service Account JSON*.
+
+1. Mode - select the desired mode to enable WP-Stateless.
+2. Bucket - insert the name of the bucket you created in Step 3.
+3. Service Account JSON - open the JSON file you obtained in Step 4 and copy the contents into this textarea.
+
+Click *Save Changes* and upload something via the Media Library. If you set the WP-Stateless mode to *CDN* or *Stateless*, you should see the media's file URL referencing Google Cloud Storage (*storage.googleapis.com*).
