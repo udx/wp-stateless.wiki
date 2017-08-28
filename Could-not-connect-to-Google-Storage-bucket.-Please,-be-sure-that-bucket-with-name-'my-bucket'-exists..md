@@ -1,1 +1,0 @@
-https://github.com/wpCloud/wp-stateless/issues/45
