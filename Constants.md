@@ -6,7 +6,7 @@ Constants are set via the [wp-config.php file](https://codex.wordpress.org/Editi
 accepted values: `disabled`, `backup`, `cdn`, `stateless`  
 default value: `cdn`
 
-## WP_STATELESS_MEDIA_BODY_REWTITE
+## WP_STATELESS_MEDIA_BODY_REWRITE
 Scans post content and meta during presentation and replaces local media file urls with GCS urls. This setting does not modify your database.  
   
 accepted values: `true`, `false`  
