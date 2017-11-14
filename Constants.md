@@ -64,3 +64,10 @@ Hide the WP-Stateless setup assistant.
   
 accepted values: `true`, `false`  
 default value: `false`  
+
+## WP_STATELESS_CONSOLE_LOG
+Enables [Chrome Logger](https://chrome.google.com/webstore/detail/chrome-logger/) log output.
+  
+accepted values: `true`, `false`  
+default value: `false`  
+
