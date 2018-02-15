@@ -18,6 +18,6 @@ This permission allows us to view your existing Google Cloud Storage buckets and
 
 This permission allows us to view your existing Google Cloud Billing Accounts and create new billing accounts on your behalf. The setup assistant allows you to select an existing account or create a new one. This permission is used to do these actions.
 
-# Permissions Prompt
+# Permissions Consent Prompt
 
 ![permission request screenshot](https://ps.w.org/wp-stateless/assets/screenshot-4.png)
