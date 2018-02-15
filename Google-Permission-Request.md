@@ -21,3 +21,9 @@ This permission allows us to view your existing Google Cloud Billing Accounts an
 # Permissions Consent Prompt
 
 ![permission request screenshot](https://ps.w.org/wp-stateless/assets/screenshot-4.png)
+
+# Privacy Policy
+
+Our app provides a seamless process for WordPress users of our distributed software to login and begin setting up their Google Cloud Project. During this process, we utilize our oAuth page and token to create an access token that allows the user to continue the setup the process on their WordPress website.
+
+To be clear, once the user login process is complete we do not retain any tokens or access credentials on our service.
