@@ -8,7 +8,7 @@ accepted values (_string_): `disabled`, `backup`, `cdn`, `stateless`
 default value: `cdn`
 
 ## WP_STATELESS_MEDIA_BODY_REWRITE
-Scans post content and meta during presentation and replaces local media file urls with GCS urls. Depending on the amount of meta, this could be significantly impact performance negatively. This setting does not modify your database.  
+Scans post content and meta during presentation and replaces local media file urls with GCS urls. When selecting meta or true depending on the amount of meta, this could be significantly impact performance negatively. This setting does not modify your database.  
 
 Settings name: General - File URL Replacement  
 accepted values (_string_): `editor`, `meta`, or `true` (Editor & Meta)  
