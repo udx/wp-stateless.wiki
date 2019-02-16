@@ -19,7 +19,9 @@ With a billing account in place, visit the [Google Cloud Console](https://consol
 
 ## 3. Create Google Cloud Bucket
 
-From within your project, visit *Storage > [Browser](https://console.cloud.google.com/storage/browser)* and click *[Create Bucket](https://console.cloud.google.com/storage/create-bucket)*.
+1. From within your project, visit *Storage > [Browser](https://console.cloud.google.com/storage/browser)* and click *[Create Bucket](https://console.cloud.google.com/storage/create-bucket)*.
+2. Go to the Permissions tab for the bucket and enable Object-level permissions.
+3. Make the bucket data available publicly by following these steps: *[Make Data Public](https://cloud.google.com/storage/docs/access-control/making-data-public)*.
 
 ## 4. Create Google Cloud Service Account
 
