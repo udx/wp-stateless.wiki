@@ -12,6 +12,15 @@ wp stateless sync images <uri> [<type>] [--start=<val>] [--limit=<val>] [--end=<
 wp stateless sync files <uri> [<type>] [--start=<val>] [--limit=<val>] [--end=<val>] [--batch=<val>] [--batches=<val>] [--b] [--log] [--o] [--force] [--continue] [--fix] [--order]
 ```
 
+The information on the subcommands can be found from the following commands.
+```
+
+wp stateless upgrade --help
+
+wp stateless sync --help
+
+```
+
 #### Subcommand `upgrade`.
 Uses for upgrade DB after updating plugin. 
 
