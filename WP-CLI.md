@@ -40,7 +40,7 @@ Limit by default set to 100.
 | --force       | Force sync all images or files |
 | --continue    | Continue the last process |
 | --fix         | Try to fix previously failed items |
-| --order       | Order (sql ORDER BY). May be ASC or DESC |
+| --order       | Order (sql ORDER BY). May be ASC or DESC. By default is DESC |
 
 
 ## EXAMPLES
@@ -68,10 +68,11 @@ _Run process with additional logs in command line._
 #### wp stateless sync images --url=example.com --force
 _Run process for all existing images, including already synchronized images._
 
-#### wp stateless sync images --url=example.com --continue
-_Run process from last synchronized image._
+#### wp stateless sync images --url=example.com --continue --order=ASC
+_Run process from last synchronized image, items will be ordered by ASC._
 
 #### wp stateless sync images --url=example.com --fix
 _Run process only for previously failed items and trying to fix its._
+
 
 
