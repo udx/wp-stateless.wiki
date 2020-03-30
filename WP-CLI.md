@@ -49,7 +49,7 @@ Limit by default set to 100.
 | --force        | Force sync all images or files |
 | --continue     | Continue the last process |
 | --fix          | Try to fix previously failed items |
-| --use_wildcards| Use wildcards for sync |
+| --use_wildcards| Use wildcards for sync proccess |
 | --order        | Order (sql ORDER BY). May be ASC or DESC. By default is DESC |
 
 
