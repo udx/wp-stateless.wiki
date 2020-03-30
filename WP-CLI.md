@@ -9,7 +9,7 @@ wp stateless upgrade meta <uri> [<type>] [--start=<val>] [--limit=<val>] [--end=
 
 wp stateless sync images <uri> [<type>] [--start=<val>] [--limit=<val>] [--end=<val>] [--batch=<val>] [--batches=<val>] [--b] [--log] [--o] [--force] [--continue] [--fix] [--order]
 
-wp stateless sync files <uri> [<type>] [--start=<val>] [--limit=<val>] [--end=<val>] [--batch=<val>] [--batches=<val>] [--b] [--log] [--o] [--force] [--continue] [--fix] [--order]
+wp stateless sync files <uri> [<type>] [--start=<val>] [--limit=<val>] [--end=<val>] [--batch=<val>] [--batches=<val>] [--b] [--log] [--o] [--force] [--continue] [--fix] [--use_wildcards] [--order]
 ```
 
 The information on the subcommands can be found from the following commands.
@@ -44,12 +44,13 @@ Limit by default set to 100.
 
 ## Optional arguments which uses only for subcommand `sync`
 
-| Argument      | Description |
-| ------------- | ------------- |
-| --force       | Force sync all images or files |
-| --continue    | Continue the last process |
-| --fix         | Try to fix previously failed items |
-| --order       | Order (sql ORDER BY). May be ASC or DESC. By default is DESC |
+| Argument       | Description |
+| -------------  | ------------- |
+| --force        | Force sync all images or files |
+| --continue     | Continue the last process |
+| --fix          | Try to fix previously failed items |
+| --use_wildcards| Use wildcards for sync |
+| --order        | Order (sql ORDER BY). May be ASC or DESC. By default is DESC |
 
 
 ## EXAMPLES
@@ -83,5 +84,7 @@ _Run process from last synchronized image, items will be ordered by ASC._
 #### wp stateless sync images --url=example.com --fix
 _Run process only for previously failed items and trying to fix its._
 
+#### wp stateless sync images --url=example.com --use_wildcards
+_Run process with using wildcards._
 
 
