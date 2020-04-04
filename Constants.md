@@ -151,3 +151,12 @@ Ensures compatibility with WP Smush.
   
 accepted values (_bool_): `true`, `false`  
 default value: `false`  
+
+# Other Constant:
+
+## WP_STATELESS_LEGACY_URL_TO_POSTID
+Use this constant if you change the Bucket Folder (root_dir) after uploading the image.
+This can be a little slow at first run.
+
+accepted values (_bool_): `true`  
+default value: `none`
