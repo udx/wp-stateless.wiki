@@ -9,3 +9,4 @@ We will disable the WP option `Organize Media` in Settings >> Media page. If it 
 Third-party plugins that don't use the media library will ignore the `Bucket Folder` setting. They will upload to there own directory.
 In multisite, they will upload inside specific site directory (ex. sites/1), regardless of the `Bucket Folder` setting.
 
+## Note: Existing media will not be affected by these changes.
