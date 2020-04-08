@@ -10,3 +10,4 @@ Third-party plugins that don't use the media library will ignore the `Bucket Fol
 In multisite, they will upload inside specific site directory (ex. sites/1), regardless of the `Bucket Folder` setting.
 
 ## Note: Existing media will not be affected by these changes.
+## Note: Please review your `Bucket Folder` setting after the update.
