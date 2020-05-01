@@ -57,7 +57,7 @@ accepted values (_string_): `true`, `false`
 default value: `true`  
 
 ## WP_STATELESS_MEDIA_CUSTOM_DOMAIN
-Replace the default GCS domain with your own custom domain. This will require you to [configure a CNAME](https://cloud.google.com/storage/docs/xml-api/reference-uris#cname).
+Replace the default GCS domain with your own custom domain. This will require you to [configure a CNAME](https://cloud.google.com/storage/docs/xml-api/reference-uris#cname). Be advised that the bucket name and domain name must match exactly, and HTTPS is not supported with a custom domain out of the box. 
 
 Settings name: File URL - Domain  
 accepted values (_string_): Domain name  
