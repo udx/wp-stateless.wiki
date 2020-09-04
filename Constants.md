@@ -69,7 +69,7 @@ Prepends a random set of numbers and letters to the filename. This is useful for
 
 Settings name: File URL - Cache-Busting  
 accepted values (_string_): `true`, `false`  
-default value: `true`  
+default value: `false`  
 
 ## WP_STATELESS_MEDIA_HIDE_SETTINGS_PANEL
 Hide the WP-Stateless settings panel.  
