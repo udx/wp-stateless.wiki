@@ -89,6 +89,12 @@ Enables [Chrome Logger](https://chrome.google.com/webstore/detail/chrome-logger/
 accepted values (_bool_): `true`, `false`  
 default value: `none`  
 
+## WP_STATELESS_MEDIA_UPLOAD_CHUNK_SIZE
+Upload media to GCS in chunk. Useful if need to upload large files. 
+
+accepted values (_int_): Chunk size in `byte`.  
+default value: 80% of `free memory` or `10mb`.  
+
 # Compatibility Constants
 
 ## WP_STATELESS_DYNAMIC_IMAGE_SUPPORT
