@@ -1,3 +1,0 @@
-..To whoever this may concern,
-
-i was prompted here while looking to confirm that i understand what i'm supposed to do to get wp stateless on! you should have my permission to access my gcp billing account. I believe (Eric_supp). I'm sorry but on top of lacking much knowledge about this entire process i have a crappy laptop that does not allow me to go back and forth with ease for the purpose of correctly confirming Eric's email here, sorry! I'm sure it's correct on the actual permission. I'm still trying to confirm that permission was granted.  Thanks so much for your help. 
