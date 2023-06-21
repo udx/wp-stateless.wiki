@@ -11,7 +11,7 @@ The WP-Stateless setup assistant will walk you through the process of creating a
 
 Every Google Cloud project needs an associated billing account, and it can be helpful to have this billing account in place before creating your project. Simply visit https://console.cloud.google.com/billing/create and follow the instructions.
 
-If you are new to Google Cloud, you will be presented with a [$300 credit](https://cloud.google.com/free/) to spend over the next 12 months.
+If you are new to Google Cloud, you will be presented with a [$300 credit](https://console.cloud.google.com/freetrial?referralId=e1c28cf728ff49b38d4eb5add3f5bfc8) to spend over the next 12 months.
 
 ## 2. Create Google Cloud Project
 
