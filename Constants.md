@@ -201,4 +201,4 @@ default value: `none`
 Use this constant if your Google Storage bucket is created with [uniform bucket-level access](https://cloud.google.com/storage/docs/uniform-bucket-level-access), that does not support ACL.
 
 accepted values (_bool_): `true`  
-default value: `none`
+default value: `false`
