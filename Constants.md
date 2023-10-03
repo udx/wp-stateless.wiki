@@ -196,3 +196,9 @@ This can be a little slow at first run.
 
 accepted values (_bool_): `true`  
 default value: `none`
+
+## WP_STATELESS_SKIP_ACL_SET
+Use this constant if your Google Storage bucket is created with [uniform bucket-level access](https://cloud.google.com/storage/docs/uniform-bucket-level-access), that not support ACL.
+
+accepted values (_bool_): `true`  
+default value: `none`
