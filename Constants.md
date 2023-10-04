@@ -4,7 +4,7 @@ Constants are set via the [wp-config.php file](https://codex.wordpress.org/Editi
 
 ## WP_STATELESS_MEDIA_MODE
 Settings name: General - Mode  
-accepted values (_string_): `disabled`, `backup`, `cdn`, `stateless`  
+accepted values (_string_): `disabled`, `backup`, `cdn`, `stateless`, `ephemeral`
 default value: `cdn`
 
 ## WP_STATELESS_MEDIA_BODY_REWRITE
