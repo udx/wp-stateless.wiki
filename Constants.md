@@ -148,6 +148,15 @@ Use this constant if your Google Storage bucket is created with [uniform bucket-
 accepted values (_bool_): `true`  
 default value: `false`
 
+## WP_STATELESS_POSTMETA
+
+Since `4.0.0`
+
+Read Google Cloud Storage file data from postmeta instead of the custom WP-Stateless database tables.
+
+accepted values (_bool_): `true`  
+default value: `false`
+
 # Compatibility Constants
 
 ## WP_STATELESS_DYNAMIC_IMAGE_SUPPORT
