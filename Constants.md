@@ -157,6 +157,16 @@ Read Google Cloud Storage file data from postmeta instead of the custom WP-State
 accepted values (_bool_): `true`  
 default value: `false`
 
+## WP_STATELESS_BATCH_HEALTHCHECK_INTERVAL
+
+Since `4.0.0`
+
+Defines an interval in minutes for periodical health checks of a batch background process (like data optimization).
+
+accepted values (_int_): `7`  
+default value: `5`  
+minimal value: `5`
+
 # Compatibility Constants
 
 ## WP_STATELESS_DYNAMIC_IMAGE_SUPPORT
